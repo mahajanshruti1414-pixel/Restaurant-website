@@ -18,3 +18,7 @@ A responsive restaurant website developed by a team of three members.
 ## Getting Started
 
 Open `index.html` in a web browser to view the website.
+
+The gallery page is available in the [Gallery folder](Gallery/index.html).
+
+The contact form page is available in the [Contact Form folder](Contact%20Form/index.html).
