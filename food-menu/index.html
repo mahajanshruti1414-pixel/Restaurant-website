@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ef">
+    <title>Our Menu | Olive &amp; Thyme</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Olive and Thyme home">
+        <span class="brand-mark" aria-hidden="true">O</span>
+        <span>olive <span class="brand-amp">&amp;</span> thyme</span>
+      </a>
+      <a class="header-link" href="#menu">Explore the menu <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> FRESH FROM OUR KITCHEN</p>
+        <div class="intro-row">
+          <div>
+            <h1 id="page-title">Good food.<br><span>Good mood.</span></h1>
+            <p class="intro-copy">Thoughtful ingredients, familiar favorites, and a little something new. Find your next favorite.</p>
+          </div>
+          <div class="open-note">
+            <span class="open-dot" aria-hidden="true"></span>
+            <span>Made fresh, served with love</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A LITTLE BIT OF EVERYTHING</p>
+            <h2 id="menu-heading">The menu</h2>
+          </div>
+          <label class="search-box">
+            <span class="visually-hidden">Search menu</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="menu-search" type="search" placeholder="Find a dish..." autocomplete="off">
+          </label>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="category-list" id="category-list" aria-label="Filter menu by category"></div>
+          <p class="menu-count" id="menu-count" aria-live="polite"></p>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No dishes found. Try another search.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Olive &amp; Thyme</span>
+      <span>Good things take time. Great food takes care.</span>
+      <button class="order-button" id="order-button" type="button" aria-live="polite">
+        Your order <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

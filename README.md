@@ -12,11 +12,12 @@ A responsive restaurant website developed by a team of three members.
    
 ## Project Information
 
-- **Project Name:** Restaurant Website
+- **Project Name:** gRestaurant Website
 - **Team Size:** 3 members
 
 ## Getting Started
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 Open `home/index.html` for the homepage or `location/index.html` for the location page. Each page has its own stylesheet and JavaScript in its folder. Replace the location page's address and opening-hours placeholders with the restaurant's details.
 =======
@@ -26,3 +27,6 @@ The gallery page is available in the [Gallery folder](Gallery/index.html).
 
 The contact form page is available in the [Contact Form folder](Contact%20Form/index.html).
 >>>>>>> 5c5ab365781ca565a6f6c1c9eb25b7d6137713c4
+=======
+Open `food-menu/index.html` in a web browser to view the food menu.
+>>>>>>> FoodMenu
