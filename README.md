@@ -12,9 +12,9 @@ A responsive restaurant website developed by a team of three members.
    
 ## Project Information
 
-- **Project Name:** Restaurant Website
+- **Project Name:** gRestaurant Website
 - **Team Size:** 3 members
 
 ## Getting Started
 
-Open `index.html` in a web browser to view the website.
+Open `food-menu/index.html` in a web browser to view the food menu.
