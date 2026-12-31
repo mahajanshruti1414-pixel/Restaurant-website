@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17251e">
+    <meta name="description" content="A welcoming place to enjoy good food and good company.">
+    <title>Home | The Garden Table</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="The Garden Table home">The Garden Table<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">Our story</a>
+        <a href="#visit">Visit us</a>
+        <a class="nav-cta" href="#visit">Get in touch</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">Good food, good company</p>
+          <h1>A little more<br>joy at the table.</h1>
+          <p class="hero-copy">Settle in, slow down, and enjoy a meal made for sharing.</p>
+          <a class="button" href="#visit">Come on in <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="plate"><div class="plate-center"></div></div>
+          <div class="leaf leaf-one"></div>
+          <div class="leaf leaf-two"></div>
+          <div class="leaf leaf-three"></div>
+        </div>
+        <span class="hero-note">Made with care, shared with love</span>
+      </section>
+
+      <section class="intro section-wrap" id="about">
+        <p class="eyebrow">A seat for everyone</p>
+        <h2>Come as you are.<br><span>Stay for a while.</span></h2>
+        <p class="intro-copy">The best moments happen around a table. We’re here to make those moments feel a little more special, one welcoming meal at a time.</p>
+      </section>
+
+      <section class="visit" id="visit">
+        <div>
+          <p class="eyebrow">Your table is waiting</p>
+          <h2>Make yourself<br>at home.</h2>
+        </div>
+        <a class="button button-light" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#home">The Garden Table<span>.</span></a>
+      <p>Good food is better together.</p>
+      <small>© <span id="current-year"></span> The Garden Table</small>
+    </footer>
+  </body>
+</html>

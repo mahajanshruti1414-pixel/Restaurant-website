@@ -17,4 +17,4 @@ A responsive restaurant website developed by a team of three members.
 
 ## Getting Started
 
-Open `index.html` in a web browser to view the website.
+Open `home/index.html` for the homepage or `location/index.html` for the location page. Each page has its own stylesheet and JavaScript in its folder. Replace the location page's address and opening-hours placeholders with the restaurant's details.
