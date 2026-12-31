@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="gallery-header">
+    <h1>Gallery</h1>
+    <p>Explore our food and restaurant atmosphere.</p>
+  </header>
+
+  <main>
+    <section class="gallery-grid" aria-label="Restaurant gallery">
+      <button class="gallery-item" type="button" data-caption="Signature dish">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554" alt="A colorful signature dish">
+      </button>
+      <button class="gallery-item" type="button" data-caption="Fresh ingredients">
+        <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088" alt="Fresh ingredients prepared for a meal">
+      </button>
+      <button class="gallery-item" type="button" data-caption="Restaurant interior">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="Elegant restaurant interior">
+      </button>
+      <button class="gallery-item" type="button" data-caption="Dining experience">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0" alt="A table set for dining">
+      </button>
+      <button class="gallery-item" type="button" data-caption="Chef's special">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141" alt="A chef's special meal">
+      </button>
+      <button class="gallery-item" type="button" data-caption="Dessert selection">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307" alt="A selection of desserts">
+      </button>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close image preview">&times;</button>
+    <img class="lightbox-image" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
